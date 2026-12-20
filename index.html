@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bot Algorítmico Binance Spot — Python + Panel Web + Telegram</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: #0b0e14; color: #e6edf3; line-height: 1.6; }
+    .container { max-width: 960px; margin: 0 auto; padding: 48px 20px; }
+    header { text-align: center; padding: 40px 0 60px; }
+    .badge { display: inline-block; background: rgba(240, 185, 11, 0.15); color: #f0b90b; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; margin-bottom: 16px; }
+    h1 { font-size: 2.6rem; line-height: 1.2; margin-bottom: 18px; color: #ffffff; }
+    .subtitle { font-size: 1.15rem; color: #8b949e; max-width: 680px; margin: 0 auto 32px; }
+    .btn { display: inline-block; background: #f0b90b; color: #0b0e14; font-weight: 700; padding: 16px 34px; border-radius: 10px; text-decoration: none; font-size: 1.05rem; transition: transform 0.15s; }
+    .btn:hover { transform: translateY(-2px); background: #ffd13b; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; margin: 40px 0; }
+    .card { background: #161b22; border: 1px solid #30363d; border-radius: 14px; padding: 26px; }
+    .card h3 { color: #f0b90b; margin-bottom: 10px; font-size: 1.15rem; }
+    .card p { color: #9ea7b3; font-size: 0.95rem; }
+    .box { background: #161b22; border: 1px solid #30363d; border-radius: 14px; padding: 32px; margin-top: 40px; }
+    .box h2 { margin-bottom: 16px; color: #fff; }
+    ul { list-style: none; }
+    ul li { padding: 8px 0; border-bottom: 1px solid #21262d; color: #c9d1d9; }
+    ul li:last-child { border-bottom: none; }
+    footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid #21262d; text-align: center; font-size: 0.82rem; color: #6e7681; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">PYTHON • BINANCE SPOT API • TELEGRAM</span>
+      <h1>Automatiza tu Trading en Binance con Control desde tu Móvil</h1>
+      <p class="subtitle">Código fuente completo en Python con estrategia EMA 12/50 + filtro RSI, panel visual interactivo en navegador, simulador histórico y alertas en tiempo real por Telegram.</p>
+      <a href="#obtener" class="btn">Ver Paquete Completo (29 €)</a>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h3>📈 Estrategia + Gestión de Riesgo</h3>
+        <p>Cruce de medias exponenciales (EMA 12/50) filtrado por RSI (14), con Stop-Loss fijo y Trailing Stop automático para proteger beneficios.</p>
+      </div>
+      <div class="card">
+        <h3>📱 Control Remoto por Telegram</h3>
+        <p>Recibe notificaciones al instante en cada operación y consulta el precio, RSI o gráficos actualizados escribiendo <strong>/estado</strong> o <strong>/grafico</strong>.</p>
+      </div>
+      <div class="card">
+        <h3>🖥️ Panel Web Interactivo</h3>
+        <p>Incluye dashboard local en Streamlit para visualizar curvas, indicadores, saldo y registro histórico sin tocar código.</p>
+      </div>
+      <div class="card">
+        <h3>🧪 Modo Simulación y Real</h3>
+        <p>Prueba la estrategia con saldo ficticio (Paper Trading) y datos reales de Binance antes de operar con capital real.</p>
+      </div>
+    </div>
+
+    <div class="box" id="obtener">
+      <h2>¿Qué incluye la descarga inmediata?</h2>
+      <ul>
+        <li>✅ <strong>bot.py</strong> — Motor principal con memoria persistente (state.json) y control por Telegram.</li>
+        <li>✅ <strong>dashboard.py</strong> — Interfaz web interactiva con gráficos en vivo.</li>
+        <li>✅ <strong>backtest.py</strong> — Simulador histórico de 1 año con cálculo de comisiones reales.</li>
+        <li>✅ <strong>ver_grafico.py</strong> — Exportador automático de gráficos en alta resolución.</li>
+        <li>✅ <strong>README.md + requirements.txt</strong> — Guía paso a paso para Mac, Windows y Linux.</li>
+      </ul>
+      <div style="text-align: center; margin-top: 28px;">
+        <a href="mailto:ncjuanpabloestrade@https://gmail.com" class="btn">Solicitar Acceso Inmediato — 29 €</a>
+        <p style="margin-top: 12px; font-size: 0.85rem; color: #8b949e;">Pago único • Entrega digital inmediata (.zip) • Sin suscripciones</p>
+      </div>
+    </div>
+
+    <footer>
+      <p><strong>Aviso Legal:</strong> Este software se distribuye exclusivamente como herramienta técnica de automatización y con fines educativos. No constituye asesoramiento financiero ni garantiza rendimientos futuros. El usuario es el único responsable de su configuración, sus claves API y sus decisiones de inversión.</p>
+    </footer>
+  </div>
+</body>
+</html>
